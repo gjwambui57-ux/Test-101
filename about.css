@@ -34,3 +34,11 @@ nav :hover {
   color: black;
   transition: all 0.3s ease;
 }
+
+.page-title {
+  font-size: 70px;
+  font-weight: bold;
+  color: purple;
+  text-align: center;
+  margin-top: 20px;
+}

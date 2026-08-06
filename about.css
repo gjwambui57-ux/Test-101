@@ -101,3 +101,17 @@ nav :hover {
 .founder-back {
   transform: rotateY(180deg);
 }
+
+footer {
+  background-color: #000;
+  text-align: center;
+  color: #fff;
+  padding: 3px;
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
+  padding: 30px;
+  margin: 30px;
+}

@@ -1,0 +1,229 @@
+/* Remove default spacing from all elements */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main page styling */
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #090b16;
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header */
+.site-header {
+    background: #11152a;
+    border-bottom: 2px solid #7c3aed;
+    padding: 18px 7%;
+}
+
+/* Navigation */
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #a78bfa;
+    font-size: 28px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links .active {
+    color: #a78bfa;
+}
+
+/* Main content */
+main {
+    flex: 1;
+    padding: 50px 20px;
+}
+
+/* Form container */
+.form-section {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    padding: 35px;
+    background: #13172c;
+    border-radius: 16px;
+    box-shadow: 0 0 25px rgba(124, 58, 237, 0.25);
+}
+
+.form-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.form-heading h2 {
+    margin-bottom: 10px;
+    color: #a78bfa;
+    font-size: 32px;
+}
+
+.form-heading p {
+    color: #b8b8c7;
+    line-height: 1.6;
+}
+
+/* Form grid */
+#gameForm {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+/* Form fields */
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #e5e7eb;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #343956;
+    border-radius: 8px;
+    background: #0c1020;
+    color: #ffffff;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 8px rgba(139, 92, 246, 0.5);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.full-width {
+    grid-column: 1 / -1;
+}
+
+/* Error messages */
+.error-message {
+    min-height: 18px;
+    margin-top: 6px;
+    color: #ff6b6b;
+    font-size: 14px;
+}
+
+/* Invalid inputs */
+.input-error {
+    border-color: #ff6b6b !important;
+}
+
+/* Submit button */
+.submit-button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #7c3aed;
+    color: #ffffff;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.submit-button:hover {
+    background: #6d28d9;
+    transform: translateY(-2px);
+}
+
+/* Success message */
+.success-message {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: #4ade80;
+    font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+    padding: 20px;
+    background: #11152a;
+    color: #b8b8c7;
+    text-align: center;
+}
+
+/* Tablet design */
+@media screen and (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #gameForm {
+        grid-template-columns: 1fr;
+    }
+
+    .full-width {
+        grid-column: auto;
+    }
+
+    .success-message {
+        grid-column: auto;
+    }
+}
+
+/* Mobile design */
+@media screen and (max-width: 480px) {
+    main {
+        padding: 25px 12px;
+    }
+
+    .form-section {
+        padding: 22px 16px;
+    }
+
+    .form-heading h2 {
+        font-size: 25px;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 14px;
+    }
+}

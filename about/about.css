@@ -95,12 +95,17 @@ nav :hover {
   color: #fff;
 }
 .founder-front img {
-  width: 200px;
-  height: 250px;
+  width: 400px;
+  height: 290px;
   border-radius: 20px;
   object-fit: cover;
   border: solid 2px #fff;
   margin-bottom: 5px;
+}
+
+.founder-name {
+  color: #e0b03d;
+  font-size: 50px;
 }
 
 .founder-back {
@@ -108,16 +113,19 @@ nav :hover {
   transform: rotateY(180deg);
 }
 
+.founder-back p {
+  font-size: large;
+}
+
 footer {
   background-color: #090b16;
   text-align: center;
   color: #e0b03d;
-  padding: 3px;
+  padding: 20px;
 }
 
 footer a {
   color: #e0b03d;
   text-decoration: none;
-  padding: 30px;
-  margin: 30px;
+  margin: 100px;
 }
